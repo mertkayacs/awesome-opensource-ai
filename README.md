@@ -235,6 +235,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [GLM-5](https://github.com/zai-org/GLM-5) - Open-source mixture-of-experts language model family optimized for long-horizon planning, agentic tasks, and coding. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zai-org/GLM-5?style=social)
 - [Bonsai Demo](https://github.com/PrismML-Eng/Bonsai-demo) - Local runtime and model package for the Bonsai ternary reasoning model family, with GGUF and MLX support for on-device text, vision, and tool-calling workloads. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PrismML-Eng/Bonsai-demo?style=social)
 - [Jebadiah](https://github.com/getainode/jebadiah) - Decision-model family with training code, evaluation records, and local-serving recipes for scoring typed choices, yes/no questions, and rubrics from label-token probabilities. ![GitHub stars](https://img.shields.io/github/stars/getainode/jebadiah?style=social)
+- [JevAlt](https://github.com/mertkayacs/jevalt) - Open decision-model family (Deem-4B, Karar-4B, Wähler-4B) for English, Turkish and German with training code, published evaluation records, GGUF builds and a `/v1/systemone` server that returns a probability for every option. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/mertkayacs/jevalt?style=social)
 
 #### Multimodal & Vision-Language Codebases
 
